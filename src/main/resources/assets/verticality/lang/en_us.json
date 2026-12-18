@@ -1,5 +1,11 @@
 {
-  "itemGroup.verticality": "Example Mod Tab",
-  "block.verticality.example_block": "Example Block",
-  "item.verticality.example_item": "Example Item"
+  "item.verticality.stone_climbing_pick": "Stone Climbing Pick",
+  "item.verticality.iron_climbing_pick": "Iron Climbing Pick",
+  "item.verticality.golden_climbing_pick": "Golden Climbing Pick",
+  "item.verticality.diamond_climbing_pick": "Diamond Climbing Pick",
+  "item.verticality.netherite_climbing_pick": "Netherite Climbing Pick",
+  "item.verticality.altimeter": "Altimeter",
+  "item.verticality.depth_gauge": "Depth Gauge",
+  "message.verticality.depth": "Depth: %s m",
+  "message.verticality.depth_unavailable": "Unable to determine depth"
 }
